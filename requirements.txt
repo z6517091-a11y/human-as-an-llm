@@ -1,0 +1,7 @@
+# 核心玩法零依赖，以下均为可选：
+# GPT-4o / GPT-4 真实 BPE 词表
+# tiktoken
+# jieba 中文词级分词
+# jieba
+# Qwen2.5 / DeepSeek 等 HuggingFace 真实词表
+# transformers
