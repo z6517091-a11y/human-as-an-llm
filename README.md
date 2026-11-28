@@ -21,7 +21,7 @@
 ## 🚀 快速开始
 
 ```bash
-git clone https://github.com/<your-name>/human-as-an-llm.git
+git clone https://github.com/z6517091-a11y/human-as-an-llm.git
 cd human-as-an-llm
 
 # 零依赖模式（内置基础分词）即可直接运行
